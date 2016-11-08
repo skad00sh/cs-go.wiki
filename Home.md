@@ -1,6 +1,6 @@
-## Skad00sh Welcomes you to the cs-go wiki!
+## Skad00sh Welcomes you to the cs-go wiki!          
 
 
-### Guides:
-1. Configs
-2. ???
+### Guides:          
+1. [Configs](https://github.com/skad00sh/cs-go/wiki/Configs)           
+2. ???        
